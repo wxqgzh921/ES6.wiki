@@ -41,3 +41,50 @@ a.渲染引擎  取得网页内容，并解释显示
 b.js引擎 解析和执行js代码
 
 **## 6.html5有哪些新特性、移除了那些元素？如何处理HTML5新标签的浏览器兼容问题？如何区分 HTML 和 HTML5？**
+html5不是sgml（标准通用标记语言，是一种定义电子文档结构和描述其内容的国际标准语言）的子集，主要是关于图像，位置，存储，多任务等功能的增加。 
+新特性：
+拖拽释放（drag and drop）api，语义化更好的内容标签（header,nav,footer,aside,article,section）,音频，视频api(audio,video),画布api（canvas）,地理（geolocation）api，本地离线存储localStorage长期存储数据，浏览器关闭后数据不丢失，sessionStorage的数据在浏览器关闭后自动删除。表单控件：calendar，date,time,email,url,search;新的技术webworker，websocket,geolocation
+移除的元素：
+纯表现的元素：basefont，big，center，font，s,strike,tt,u;
+对可用性产生负面影响的元素：frame,frameset,noframes;
+支出html5的新标签：
+ie7,ie8,ie6,支持通过document.createElement方法产生的标签，可以利用这一特性让浏览器支持html5新标签；浏览器支持新标签后，还需要添加标签默认的样式；
+html5:最先由whatwg（web超文本应用技术工作组）命名的一种超文本标记语言
+区别：
+1.文档类型声明上
+html：<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.O Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+html5: <!DOCTYPE html>
+2.结构语义上 
+html4.0：没有体现结构语义化的标签 <div id="header"></div>
+html5:提供了一些语义新标签<header>,<nav>,<article>,<aside>,<footer>...
+3.强大的html5新功能
+1.强大的绘图功能，新增视频标签<video>
+**## 7.简述一下你对HTML语义化的理解？**
+语义化：根据内容的结构化（内容语义化），选择合适的标签（代码语义化）便于开发者阅读和写出跟优雅的代码的同时让浏览器的爬虫和机器很好的解析。
+语义化的意义：
+1.在没有css的情况下，页面也能呈现出很好的内容结构，代码结构
+2.用户体验：例如title,alt用于解释名词或解释图片信息，label标签的活用。
+3.有益于seo,和搜索引擎建立良好沟通，有助于爬虫抓取更多的有效信息。爬虫依赖于标签来确定上下文和各个关键字的权重。
+4.方便其他设备解析
+5.便于团队开发和维护，语义化更具可读性
+**## 8.HTML5的离线储存怎么使用，工作原理能不能解释一下？**
+在用户没有与因特网连接时，可以正常访问站点或应用，在用户与因特网连接时，更新用户机器上的缓存文件。
+原理：html5的离线存储是基于一个新建的.appcache文件的缓存机制，通过这个文件上的解析清单离线存储资源，这些资源就会像cookie一样被存储了下来，当网络处于离线状态下时，浏览器会通过被离线存储的数据进行页面展示。
+使用：
+1.页面头部像下面一样加入-个manifest的属性；
+2.在cache.manifest文件的编写离线存储的资源；
+CACHE MANIFEST
+#v0.11
+CACHE:
+js/app.js
+css/style.css
+NETWORK:
+resourse/logo.png
+FALLBACK:
+//offline.html
+3.在离线状态时，操作window.applicationCache进行需求实现。
+
+
+
+
