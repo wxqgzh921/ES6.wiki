@@ -28,7 +28,7 @@ html4.01中的doctype需要对dtd进行引用，因为html4.01基于SGML. 而htm
 区别1：link是xhtml标签，除了加载css外，还可以定义Rss等其他事务；@import 属于css范畴，只能加载css.
 区别2：link引用css时，在页面载入时同时加载； @import 先加载页面再加载css；
 区别3：link是xhtml标签，没有兼容问题，@import css2.1提出，低版本的浏览器不支持。
-区别4：link支持使用javascript控制dom去改变样式，@import 不支持
+区别4：link支持使用javascript控制dom去改变样式，@import 不支持；
 
 **## 5.介绍一下你对浏览器内核的理解？**<br/>
 主流浏览器内核：
@@ -51,10 +51,7 @@ html5不是sgml（标准通用标记语言，是一种定义电子文档结构�
 ie7,ie8,ie6,支持通过document.createElement方法产生的标签，可以利用这一特性让浏览器支持html5新标签；浏览器支持新标签后，还需要添加标签默认的样式；
 html5:最先由whatwg（web超文本应用技术工作组）命名的一种超文本标记语言;
 区别：
-1.文档类型声明上
-html：“<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.O Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">”
-<html xmlns="http://www.w3.org/1999/xhtml">
-html5: “<!DOCTYPE html>”
+1.文档类型声明上不同
 2.结构语义上 
 html4.0：没有体现结构语义化的标签 “<div id="header"></div>”
 html5:提供了一些语义新标签：header,nav,article,aside,footer...
